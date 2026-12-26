@@ -5,6 +5,7 @@ import { GithubIcon } from "./Icons";
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const cvUrl = `${import.meta.env.BASE_URL}MD_Mayenaz_Rasul_Faraz_CV.pdf?v=39c16d9d669a`;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -82,7 +83,7 @@ export default function Navbar() {
           {/* Action Buttons */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="/MD_Mayenaz_Rasul_Faraz_CV.pdf"
+              href={cvUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/5 border border-white/15 text-zinc-200 hover:text-cyan-300 hover:border-cyan-400/40 text-xs lg:text-sm font-semibold transition-all"
@@ -151,7 +152,7 @@ export default function Navbar() {
 
           <div className="pt-4 border-t border-white/10 flex flex-col gap-2">
             <a
-              href="/MD_Mayenaz_Rasul_Faraz_CV.pdf"
+              href={cvUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full text-center py-2.5 bg-white/5 border border-white/15 text-white font-semibold rounded-xl text-sm hover:border-cyan-400/40 transition-colors flex items-center justify-center gap-2"
@@ -160,7 +161,7 @@ export default function Navbar() {
               <span>View Academic CV</span>
             </a>
             <a
-              href="/MD_Mayenaz_Rasul_Faraz_CV.pdf"
+              href={cvUrl}
               download="MD_Mayenaz_Rasul_Faraz_CV.pdf"
               className="w-full text-center py-2 text-zinc-300 hover:text-cyan-300 text-xs font-medium transition-colors"
             >

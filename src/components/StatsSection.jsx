@@ -16,9 +16,9 @@ export default function StatsSection() {
     },
     {
       icon: ShieldCheck,
-      value: "600+",
-      label: "Automated Tests Built",
-      desc: "EduOS (311), CodeSentinel (125), Secure-RCE (88) & Code Agent (84)",
+      value: "12,994",
+      label: "Module Observations",
+      desc: "CodeSentinel · KC1 and JM1 evaluated separately",
     },
     {
       icon: GraduationCap,

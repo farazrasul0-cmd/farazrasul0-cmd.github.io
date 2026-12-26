@@ -157,9 +157,22 @@ export default function ProjectCaseStudy({ project, onBack }) {
 
         {/* 5. Experimental Results */}
         <section className="rounded-3xl bg-zinc-900/60 border border-white/10 p-6 sm:p-8">
-          <div className="flex items-center gap-2.5 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-5">
-            <FlaskConical className="w-4 h-4" />
-            <span>Results, Implementation &amp; Verification</span>
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div className="flex items-center gap-2.5 text-cyan-400 text-xs font-semibold uppercase tracking-wider">
+              <FlaskConical className="w-4 h-4" />
+              <span>Results, Implementation &amp; Verification</span>
+            </div>
+            {caseStudy.resultsUrl && (
+              <a
+                href={caseStudy.resultsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 hover:border-cyan-400/40 text-xs font-semibold text-cyan-300 hover:text-cyan-200 transition-colors"
+              >
+                <span>View results tables</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            )}
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {caseStudy.experimentalResults.map((res) => (

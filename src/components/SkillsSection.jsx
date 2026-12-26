@@ -34,7 +34,7 @@ export default function SkillsSection() {
       color: "from-emerald-500/20 to-teal-500/10",
       borderColor: "hover:border-emerald-500/40",
       skills: [
-        { name: "scikit-learn & SHAP", level: "Applied ML", desc: "Supervised defect prediction & Shapley metric-level attribution" },
+        { name: "scikit-learn & SHAP", level: "Applied ML", desc: "Group-aware validation, defect ranking and TreeSHAP" },
         { name: "SciPy & NumPy", level: "Evaluation", desc: "Paired t-tests, Wilcoxon signed-rank, Holm-Bonferroni corrections" },
         { name: "Qdrant & BAAI/bge-m3", level: "RAG", desc: "Dense semantic embeddings, vector indexing, cross-lingual retrieval" },
         { name: "Rank-BM25 & RRF", level: "IR", desc: "Sparse keyword matching & reciprocal rank fusion pipelines" },
