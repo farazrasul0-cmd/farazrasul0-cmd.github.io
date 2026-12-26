@@ -32,15 +32,15 @@ export default function ServicesSection() {
     },
     {
       icon: Code2,
-      title: "Program Analysis & Automated Verification",
+      title: "Software Defect Prediction & Review Prioritization",
       description:
-        "Building AST-driven static analysis, automated PR review, and explainable defect prediction pipelines for multi-language codebases.",
+        "I study how software metrics can guide code review when time is limited, and how repeated observations affect evaluation.",
       highlights: [
-        "Tree-sitter syntactic AST extraction across 6 language targets",
-        "Radon complexity, Bandit security & dual-layer secret checks",
-        "NASA PROMISE defect prediction with SHAP attribution",
+        "Group-aware 10-fold validation across identical metric vectors",
+        "Association rules (Apriori/FP-Growth) and TreeSHAP interpretation",
+        "Effort-aware review simulation under a 20% LOC budget",
       ],
-      badge: "Program Analysis",
+      badge: "Empirical SE",
       href: "#/projects/codesentinel-ai",
     },
     {
